@@ -1,0 +1,11 @@
+C:\Users\unaln\source\repos\stok takip sistemi\stok takip sistemi\bin\Debug\stok takip sistemi.exe.config
+C:\Users\unaln\source\repos\stok takip sistemi\stok takip sistemi\bin\Debug\stok takip sistemi.exe
+C:\Users\unaln\source\repos\stok takip sistemi\stok takip sistemi\bin\Debug\stok takip sistemi.pdb
+C:\Users\unaln\source\repos\stok takip sistemi\stok takip sistemi\obj\Debug\stok takip sistemi.csproj.AssemblyReference.cache
+C:\Users\unaln\source\repos\stok takip sistemi\stok takip sistemi\obj\Debug\stok_takip_sistemi.Form1.resources
+C:\Users\unaln\source\repos\stok takip sistemi\stok takip sistemi\obj\Debug\stok_takip_sistemi.Properties.Resources.resources
+C:\Users\unaln\source\repos\stok takip sistemi\stok takip sistemi\obj\Debug\stok takip sistemi.csproj.GenerateResource.cache
+C:\Users\unaln\source\repos\stok takip sistemi\stok takip sistemi\obj\Debug\stok takip sistemi.csproj.CoreCompileInputs.cache
+C:\Users\unaln\source\repos\stok takip sistemi\stok takip sistemi\obj\Debug\stok takip sistemi.exe
+C:\Users\unaln\source\repos\stok takip sistemi\stok takip sistemi\obj\Debug\stok takip sistemi.pdb
+C:\Users\unaln\source\repos\stok takip sistemi\stok takip sistemi\obj\Debug\stok takip sistemi.exe.config
